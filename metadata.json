@@ -1,0 +1,5 @@
+{
+  "name": "Industrial Performance Analytics Dashboard",
+  "description": "A high-performance manufacturing dashboard for comparing work results, featuring multi-selection charts, real-time filtering, and categorized equipment monitoring data.",
+  "requestFramePermissions": []
+}
